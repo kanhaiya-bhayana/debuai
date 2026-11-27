@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![CI](https://github.com/kanhaiya-bhayana/debuai/actions/workflows/debugai.yml/badge.svg)](https://github.com/kanhaiya-bhayana/debuai/actions)
 
-**AI-powered CLI tool that turns any stack trace into a root cause analysis — in seconds.**
+**AI-powered CLI tool that turns any stack trace into a root cause analysis.**
 
 No dashboard. No account. No SDK to integrate. Just pipe in a log and get answers.
 
